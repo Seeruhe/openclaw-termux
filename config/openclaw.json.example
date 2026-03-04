@@ -1,0 +1,40 @@
+{
+  "$schema": "https://openclaw.ai/schema/openclaw.json",
+  "version": "1.0.0",
+  "gateway": {
+    "port": 5203,
+    "host": "127.0.0.1",
+    "authToken": ""
+  },
+  "channels": {
+    "telegram": {
+      "enabled": false,
+      "dmPolicy": "pairing",
+      "botToken": "YOUR_BOT_TOKEN",
+      "streaming": "partial"
+    },
+    "feishu": {
+      "enabled": false,
+      "appId": "YOUR_APP_ID",
+      "appSecret": "YOUR_APP_SECRET"
+    }
+  },
+  "models": {
+    "default": "openai/gpt-4o-mini",
+    "providers": {
+      "openai": {
+        "apiKey": "YOUR_OPENAI_API_KEY"
+      },
+      "anthropic": {
+        "apiKey": "YOUR_ANTHROPIC_API_KEY"
+      },
+      "zhipu": {
+        "apiKey": "YOUR_ZHIPU_API_KEY"
+      }
+    }
+  },
+  "skills": {
+    "autoUpdate": true,
+    "trustedSources": ["anthropic", "openclaw", "community"]
+  }
+}
